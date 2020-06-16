@@ -1,0 +1,1 @@
+The first experiment is to read the data from a sensor (DHT11), and show the current temperature and humidity on the OLED display. The data has not been sent to any server yet. The configuration is shown in Figure below, the code can be found on this GitHub
